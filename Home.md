@@ -13,7 +13,7 @@
 |10.|Servo motor|-|5V, 50 rpm|3|-|
 
 ### Circuit diagram
-![](https://user-images.githubusercontent.com/47130794/54289870-f60b6700-45cf-11e9-88bb-71313d7b3e88.PNG)
+![](https://user-images.githubusercontent.com/47130794/56666965-87d7bb00-66ca-11e9-82e8-deb41c4a4da6.PNG)
 
 
 ### Flow chart
